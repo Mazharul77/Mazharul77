@@ -241,7 +241,7 @@ A wider list of work is on the [portfolio work section](https://mazharul77.githu
 
 <img src="assets/stats/calendar.svg" width="100%" alt="GitHub contribution calendar of Mazharul77" />
 
-<sub>Most of my work is in private repositories. These cards are rebuilt every day by a GitHub Action in this repository.</sub>
+<sub>Most of my work is in private repositories. These cards are built from the GitHub API by a script in this repository.</sub>
 
 </div>
 

@@ -1,8 +1,11 @@
 name: Rebuild stat cards
 
+# Manual only for now. To refresh the cards: Actions tab -> "Rebuild stat cards"
+# -> "Run workflow". To bring back the daily run, uncomment the two schedule
+# lines below.
 on:
-  schedule:
-    - cron: '15 0 * * *'   # every day, 06:15 in Dhaka
+  # schedule:
+  #   - cron: '15 0 * * *'   # every day, 06:15 in Dhaka
   workflow_dispatch:
 
 permissions:
